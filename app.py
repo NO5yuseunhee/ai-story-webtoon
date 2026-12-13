@@ -20,6 +20,8 @@ if st.button("작품 생성하기"):
 
             for i, scene in enumerate(scenes, 1):
                 st.markdown(f"### 장면 {i}")
+                if i <= 3:
+                    st.image(f"images/yangdori_scene{i}.png")
                 st.write(scene)
                 st.divider()
     else:
